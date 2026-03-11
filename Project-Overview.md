@@ -80,4 +80,4 @@ Running Yocto on Raspberry Pi: https://docs.yoctoproject.org/
 
 ## Schedule Page
 
-The project schedule can be found on the **Project Schedule page**.
+The project schedule can be found on the [Project Schedule page](https://github.com/users/lt47/projects/1).
