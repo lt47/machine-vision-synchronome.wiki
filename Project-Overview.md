@@ -15,7 +15,7 @@ The aim of this project is to create a machine vision synchronome with accuracie
 ## Diagrams 
 
 ### Block Diagram
-<img width="720" height="480" alt="MV Synchronome Block Diagram" src="https://github.com/user-attachments/assets/113ff97d-6b1f-479f-925a-8441a41d2eee" />
+<img width="960" height="720" alt="MV Synchronome Block Diagram" src="https://github.com/user-attachments/assets/113ff97d-6b1f-479f-925a-8441a41d2eee" />
 
 ### State Diagram
 <img width="960" height="720" alt="MV Synchronome State Diagram" src="https://github.com/user-attachments/assets/7415f6fa-c7e0-46bf-92c6-68cf7aff84d4" />
