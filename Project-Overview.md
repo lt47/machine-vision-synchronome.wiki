@@ -1,4 +1,4 @@
-# Project Overview: machine-vision-synchronome
+# machine-vision-synchronome
 
 ## Overview
 
