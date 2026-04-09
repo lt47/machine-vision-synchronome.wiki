@@ -75,7 +75,7 @@ Running Yocto on Raspberry Pi: https://docs.yoctoproject.org/
 ### Team Project Members
 
 - **Laye Tenumah** – Planning and implementation.
-
+- **Abdul Alsabbagh** – Planning and implementation.
 ---
 
 ## Schedule Page
