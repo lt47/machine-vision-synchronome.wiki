@@ -2,7 +2,7 @@
 The purpose of this page is to serve as a video review of Laye Tenumah's contribution to the AESD Final Project.
 
 # Video Outline
-<TODO: insert link to video>
+[Video!](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/ewte4646_colorado_edu/IQD2Z00dNEFgSKO0tnwbY3ffAdlwSwWlbCKGCX1DmIJvYCQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JcUKRv)
 
 The video demonstrates:
 
